@@ -1,0 +1,7 @@
+class Welcome
+{
+    public staticvoid main(String[]args)
+    {
+        System.out.println("Welcome");
+    }
+}
